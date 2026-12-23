@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsAotCompatible>true</IsAotCompatible>
+    <EnableTrimAnalyzer>true</EnableTrimAnalyzer>
+    <EnableSingleFileAnalyzer>true</EnableSingleFileAnalyzer>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PackageId>LinkPeek</PackageId>
+    <Description>HTML metadata extraction toolkit for .NET. Extracts OpenGraph, Twitter cards, JSON-LD (schema.org), microformats2, oEmbed discovery, RSS/Atom autodiscovery and favicons from HTML you have already fetched. Extraction-only and AOT-compatible.</Description>
+    <PackageTags>opengraph;twitter-cards;json-ld;schema-org;microformats;oembed;rss;atom;favicon;metadata;html;unfurl;aot</PackageTags>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="AngleSharp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" Link="README.md" />
+    <InternalsVisibleTo Include="LinkPeek.Tests" />
+    <InternalsVisibleTo Include="LinkPeek.Benchmarks" />
+  </ItemGroup>
+</Project>
